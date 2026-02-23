@@ -1,0 +1,39 @@
+{
+  "name": "worldmonitor",
+  "version": "3.0.0",
+  "description": "WorldMonitor v3 — Real-time global monitoring Discord bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "pm2": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop worldmonitor",
+    "pm2:restart": "pm2 restart worldmonitor",
+    "pm2:logs": "pm2 logs worldmonitor",
+    "register": "node src/discord/commands/registerCommands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "@discordjs/rest": "^2.3.0",
+    "discord-api-types": "^0.37.97",
+    "mongoose": "^8.0.0",
+    "rss-parser": "^3.13.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "string-similarity": "^4.0.4",
+    "node-cron": "^3.0.3",
+    "deepl-node": "^1.12.0",
+    "canvas": "^2.11.2",
+    "sharp": "^0.33.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "pm2": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}
